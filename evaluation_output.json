@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "score": 1.0,
+      "reason": "All reference tokens appear in the model answer."
+    },
+    {
+      "id": "2",
+      "score": 0.0,
+      "reason": "No reference tokens appear in the model answer."
+    },
+    {
+      "id": "3",
+      "score": 1.0,
+      "reason": "All reference tokens appear in the model answer."
+    },
+    {
+      "id": "4",
+      "score": 1.0,
+      "reason": "Exact match after normalization."
+    }
+  ],
+  "summary": {
+    "average_score": 0.75,
+    "number_of_items": 4,
+    "number_of_exact_matches": 3,
+    "number_of_failed_items": 1
+  }
+}
